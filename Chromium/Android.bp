@@ -1,0 +1,5 @@
+android_app_import {
+    name: "Chromium",
+    apk: "Chromium.apk",
+    default_dev_cert: true,
+}
