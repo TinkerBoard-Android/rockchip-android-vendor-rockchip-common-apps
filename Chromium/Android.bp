@@ -2,4 +2,9 @@ android_app_import {
     name: "Chromium",
     apk: "Chromium.apk",
     default_dev_cert: true,
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "android.ext.adservices",
+        "androidx.window.sidecar",
+    ],
 }
