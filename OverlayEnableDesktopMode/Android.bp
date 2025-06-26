@@ -1,0 +1,25 @@
+runtime_resource_overlay {
+    name: "OverlayEnableDesktopMode",
+    resource_dirs: ["res"],
+    product_specific: true,
+    sdk_version: "current",
+    required: [
+        "feature_freeform",
+        "display_settings_freeform",
+    ],
+}
+
+prebuilt_etc {
+    name: "feature_freeform",
+    sub_dir: "permissions",
+    vendor: true,
+    src: "android.software.freeform_window_management.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "display_settings_freeform",
+    vendor: true,
+    src: "display_settings_freeform.xml",
+    filename_from_src: true,
+}
