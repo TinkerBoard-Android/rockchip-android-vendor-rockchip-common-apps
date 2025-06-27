@@ -1,0 +1,13 @@
+//##############################################################################
+// RkVideoPlayer
+
+android_app_import {
+    name: "RkVideoPlayer",
+    product_specific: true,
+
+    apk: "RkVideoPlayer.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    }
+}
