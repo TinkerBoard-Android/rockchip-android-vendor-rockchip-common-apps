@@ -1,0 +1,13 @@
+//##############################################################################
+// RkVideoPlayer
+
+android_app_import {
+    name: "StressTest",
+    product_specific: true,
+
+    apk: "StressTest.apk",
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    }
+}
