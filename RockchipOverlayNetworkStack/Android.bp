@@ -1,0 +1,23 @@
+runtime_resource_overlay {
+    name: "RockchipOverlayNetworkStack_AOSP",
+    resource_dirs: ["res"],
+    manifest: "manifest_com.android.networkstack/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "RockchipOverlayNetworkStack_GMS",
+    resource_dirs: ["res"],
+    manifest: "manifest_com.google.android.networkstack/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
+
+runtime_resource_overlay {
+    name: "RockchipOverlayNetworkStack_GMS_Go",
+    resource_dirs: ["res"],
+    manifest: "manifest_com.google.android.go.networkstack/AndroidManifest.xml",
+    product_specific: true,
+    sdk_version: "current",
+}
